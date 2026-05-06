@@ -1,0 +1,6 @@
+
+module UpperModule {
+    interface Upper {
+        string to_upper(in string str);
+    };
+};
